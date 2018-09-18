@@ -5,41 +5,99 @@ Name: Hongkun Jin / StudentID 16220459 / ClassID: 20 / TeamID: 13-1
 Subteam member Name: John C Goza / ClassID:14 / TeamID: 13-1
 
 ## Lab-1
-### Home.html Link: 
+### Code Link: 
+#### HomePage:https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB1/Source/Teem13WebDesignPart/home.html
+#### LabPage:https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB1/Source/Teem13WebDesignPart/labs.html
+#### AboutPage:https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB1/Source/Teem13WebDesignPart/about.html
+#### ContactPage:https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB1/Source/Teem13WebDesignPart/contacts.html
+### Oauth Link:https://github.com/spexican924/CS5551_Labs
 
-### home.js Link:
+### Video Link: 
 
+### YouTube video Link: 
 
 ## 1. Login and Register Pages
+### OAuth Login & Registration and HTML5 Local storage
+
+![2](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB1/Documentation/Screenshots/1backendmock.png)
 
 
-![2](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/blob/master/ICP3/Documentation/1/1_1NutritionAPI.png)
-Watson Text to Speech
-![2](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/blob/master/ICP3/Documentation/1/1_2IDMWATSINAPI.png)
+### 1) mockbackend for login
+![2](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB1/Documentation/Screenshots/2routingconfig.png)
+### 2) routing config so that each url has a corresponding component
+![2](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB1/Documentation/Screenshots/3localaccountcreation.png)
+### 3) example of local account creation
+![2](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB1/Documentation/Screenshots/4factorprovesitworks.png)
+### 4) two factor authentication proving that we're hitting the google oauth api
+![2](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB1/Documentation/Screenshots/5logginginwithoauth.png)
+### 5) login via oauth
+![2](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB1/Documentation/Screenshots/6googleoauth.png)
+### 6) password query returning from oauth
+![2](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB1/Documentation/Screenshots/7login.png)
+### 7) login page with unfortunately shortened backgroud
+![2](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB1/Documentation/Screenshots/8authguading.png)
+### 8) auth guard which prevents access to the page without logging in (edited)
 
-## 2. Makean application using *url-1 to display following info:Calories and serving weight in grams
-## 3. Use Watson Text to speech API using url-2 to speak out the searched keyword
-![2](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/blob/master/ICP3/Documentation/23/APi1.png)
+## 2. Home Page
 
-![2](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/blob/master/ICP3/Documentation/23/result1.png)
-### These two pics shows the how to type the wards in food name input and good quantity input and also text area using. And these also are basic code for connecting home.js.
- 
+![2](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB1/Documentation/Screenshots/loginHTML1.png)
+### the login page
+![2](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB1/Documentation/Screenshots/HomePage.png)
+### The home page with particular design, we have link for github left down the web, and the logout button on the top right. Also show the username
+![2](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB1/Documentation/Screenshots/LabPage.png)
+### The lab page with the speech-to-text function in it.
+![2](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB1/Documentation/Screenshots/StoTcode1.png)
+### Speech-to-text HTML code
+![2](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB1/Documentation/Screenshots/StoTcss.png)
+### Speech-to-text css code
+![2](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB1/Documentation/Screenshots/StoTjs.png)
+### Speech-to-text JS code
 
-![2](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/blob/master/ICP3/Documentation/23/Ajs1.png)
+## 3. About and Contact Pages
 
-![2](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/blob/master/ICP3/Documentation/23/functionWatson1.png)
+![2](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB1/Documentation/Screenshots/Aboutpage.png)
+### About page
+![2](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB1/Documentation/Screenshots/contactsPage.png)
+### And the Contacts page, we added the google map location in it.
 
-### These two pic shows the js code for API request. Food nutrition, I used the Angular JS to request API and show the calories and totalWeight. For watson text to speech API, I used the Audio.load to keep tranfer text whenever you want.
+## 4. User Interface
+See the Screentshots above which show the interface design by Jquery and CSS style.
 
-![2](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/blob/master/ICP3/Documentation/23/re2.png
-)
-### This is the Web application showing.
-![2](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/blob/master/ICP3/Documentation/23/WebPage1.png
-)
-### This also include the results
+## 5. Quality Check:
+![2](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB1/Documentation/Screenshots/JSLint.png)
+### Code quality checking
 
-### Video Link: https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/blob/master/ICP3/Documentation/23/ICP3_hongkunJIn.mp4
-### Video YouTube Link: https://youtu.be/SVyKbggrfLA
-### Text to Speech Audio Ogg file link: https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/blob/master/ICP3/Documentation/23/result.ogg
+## 6. Create GitHub Account.
+
+![2](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB1/Documentation/Screenshots/githubPage.png)
+### This Hongkun Jin github link
+### This is Jack's github link: https://github.com/spexican924/CS5551_Labs
+
+## 7. Create ZenHub Tool Account.
+
+![2](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB1/Documentation/Screenshots/Zenburndown.png)
+
+![2](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB1/Documentation/Screenshots/Zenrepo.png)
+
+![2](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB1/Documentation/Screenshots/Zenvelocity.png)
+### We created the issue step by step, and when we finished all the issues, we closed the milestone and generate the results above.
+## 8. Create Wiki page
+### Done here.
+
+### a) Contribution Chart
+![2](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB1/Documentation/Screenshots/Contri.png)
+### This is our contribution chart.
+## 9. Creatly Tool- Draw the class diagram for school library system
+
+![2](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB1/Documentation/Screenshots/UML_school_library_sys.png)
+### Created the UML class diagram to describe the school library system. 
+
+
+## 10. References
+https://docs.google.com/spreadsheets/d/1H70l0QVUifcyMqOqfnRXdW34xEWIt66GrY2xt5X7n_c/edit#gid=1973386343
+https://medium.freecodecamp.org/how-to-build-a-simple-speech-recognition-app-a65860da6108
+
+
+https://github.com/angular/angular-cli
 
 ## Thank you
