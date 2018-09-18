@@ -12,9 +12,9 @@ Subteam member Name: John C Goza / ClassID:14 / TeamID: 13-1
 #### ContactPage:https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB1/Source/Teem13WebDesignPart/contacts.html
 ### Oauth Link:https://github.com/spexican924/CS5551_Labs
 
-### Video Link: 
+### Video Link: https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB1/documentation//Lab1_team13-1.mp4
 
-### YouTube video Link: 
+### YouTube video Link: https://youtu.be/OwF7Cn2J28g
 
 ## 1. Login and Register Pages
 ### OAuth Login & Registration and HTML5 Local storage
