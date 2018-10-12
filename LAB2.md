@@ -235,8 +235,9 @@ searchapiItems(apiItemsName) {
 ---
 ### 3. Plugin 
 > Use at least one Cordova plugin related to your project 
+
 ![14](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB2/Documentation/Screenshots/14plugins.png)
-* The another price api we using for product, it will gives the product price info when you type some word of the product name.
+* The plugins we are using
 ### 4. Performance
 > YSlow is not under maintenance
 ---
