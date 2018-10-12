@@ -5,7 +5,7 @@ John C Goza / ClassID:14 / TeamID: 13-1
 ---
 ## Lab2
 * Code Link: <br>
-[20_Hongkun Jin_Lab2_Code](https://) <br>
+[20_Hongkun Jin_Lab2_Code](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/tree/master/LAB2/Source/src) <br>
 [14_John C Goza](https://) <br>
 
 * YouTube Link:  [Hongkun Jin](https://)
