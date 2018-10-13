@@ -8,7 +8,7 @@ John C Goza / ClassID:14 / TeamID: 13-1
 [20_Hongkun Jin_GitHub](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/tree/master/LAB2/Source/src) <br>
 [14_John C Goza_GitHub](https://github.com/spexican924/CS5551_Labs) <br>
 
-* YouTube Link:  [Hongkun Jin](https://)
+* YouTube Link:  [LAB2_Video](https://youtu.be/Xfn-dVZKAfU/)
 ---
 ## Part I
 ### 1 Login and Registration Activities
