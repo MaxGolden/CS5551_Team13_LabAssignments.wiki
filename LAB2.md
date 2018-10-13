@@ -248,7 +248,7 @@ For testing we integrated jest into our ionic package along with the jest-preset
 > YSlow is not under maintenance
 
 ![16](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB2/Documentation/Screenshots/16yslowAlternative.png)
-While yslow has not been maintained for many years, we still felt it would be possible and beneficial to analyze our app's load times. To accomplish this we installed the "page load time" extension for Chrome. It provides timed analysis of the loading each  of each page component. On running the app, we found that routing to the app (including dns and request time) took 0 ms, which makes sense since the app is loaded on the machine running the test. Loading the domain object model took 1015 ms, which was the vast majority of our load time. With the complexity and wonderfully immersive UI the app has right now, a load time of 1015 for the DOM is well within bounds
+* While yslow has not been maintained for many years, we still felt it would be possible and beneficial to analyze our app's load times. To accomplish this we installed the "page load time" extension for Chrome. It provides timed analysis of the loading each  of each page component. On running the app, we found that routing to the app (including dns and request time) took 0 ms, which makes sense since the app is loaded on the machine running the test. Loading the domain object model took 1015 ms, which was the vast majority of our load time. With the complexity and wonderfully immersive UI the app has right now, a load time of 1015 for the DOM is well within bounds
 ---
 ## References
 * 1. https://www.kdnuggets.com/2017/02/machine-learning-data-science-apis-updated.html
