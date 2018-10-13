@@ -11,7 +11,7 @@ John C Goza / ClassID:14 / TeamID: 13-1
 * YouTube Link:  [Hongkun Jin](https://)
 ---
 ## Part I
-### 1) Login and Registration Activities
+### 1 Login and Registration Activities
 > The application must have a sign up and login activities. Use any of the cloud services like Firebase for the Real Time storage
 #### Login and Signup Page
 ![1](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB2/Documentation/Screenshots/1projectLoginAndSignup.png)
@@ -149,7 +149,7 @@ this.afAuth.authState.take(1).subscribe(data =>{
 ```
 * Create your account by using firebase.
 ---
-### 2) Home Activity
+### 2 Home Activity
 > Use any Machine Learning API of your choice: [Watson, GoogleML, AWS]
 #### We are using the Google Cloud Vision for this part, and also for our project.
 ![11](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB2/Documentation/Screenshots/11Googlesays.png)
@@ -178,7 +178,7 @@ this.afAuth.authState.take(1).subscribe(data =>{
 ```
 * We were using the "WEB_DETECTION" as the type we request from Google Cloud Vision Api.
 ---
-### 3) Features
+### 3 Features
 > Use any of the smart phone hardware features like Sensors/Camera/Media/Connectivity/Maps etc.
 * The `Camera` is the one we were using all the time, for profile, for searching, etc.
 Example:
@@ -231,7 +231,12 @@ searchapiItems(apiItemsName) {
 ---
 ### 2. Testing
 > Write at least 3-unit test cases related to your application
-
+![15](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB2/Documentation/Screenshots/15testExecution.png)
+#### 
+For testing we integrated jest into our ionic package along with the jest-preset-angular npm package, which helped the tests work without challenging manual configuration. After installing jest we created npm scripts to trigger the test suite and configured our tsconfig files to point towards the code we wanted tested and exclude non-testable directories. We then wrote three tests specific to our code: 
+* 1) that the app stood up and created an instance of the MyApp component
+* 2) that the MyApp component contained the accurate number of pages (in our case there are 14) 
+* 3) that the root component of the stood up app pointed to our helpful tutorial. Without a doubt, the hardest part of integrating tests into our code was establishing mocks and removing services that do not have good mocks defined by community code. We could have created a mock for one such service ourselves, but it would have taken extensive work and research into mocking both angular services and stores. Thus, addition of tests required the removal of our Translate service.
 ---
 ### 3. Plugin 
 > Use at least one Cordova plugin related to your project 
@@ -240,6 +245,8 @@ searchapiItems(apiItemsName) {
 * The plugins we are using
 ### 4. Performance
 > YSlow is not under maintenance
+![16](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB2/Documentation/Screenshots/16yslowAlternative.png)
+While yslow has not been maintained for many years, we still felt it would be possible and beneficial to analyze our app's load times. To accomplish this we installed the "page load time" extension for Chrome. It provides timed analysis of the loading each  of each page component. On running the app, we found that routing to the app (including dns and request time) took 0 ms, which makes sense since the app is loaded on the machine running the test. Loading the domain object model took 1015 ms, which was the vast majority of our load time. With the complexity and wonderfully immersive UI the app has right now, a load time of 1015 for the DOM is well within bounds
 ---
 ## References
 * 1. https://www.kdnuggets.com/2017/02/machine-learning-data-science-apis-updated.html
