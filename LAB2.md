@@ -5,8 +5,8 @@ John C Goza / ClassID:14 / TeamID: 13-1
 ---
 ## Lab2
 * Code Link: <br>
-[20_Hongkun Jin_Lab2_Code](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/tree/master/LAB2/Source/src) <br>
-[14_John C Goza](https://) <br>
+[20_Hongkun Jin_GitHub](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/tree/master/LAB2/Source/src) <br>
+[14_John C Goza_GitHub](https://github.com/spexican924/CS5551_Labs) <br>
 
 * YouTube Link:  [Hongkun Jin](https://)
 ---
@@ -215,9 +215,13 @@ text: 'From Camera',
 * Our team project is based on the IONIC 3
 ### 1. A Main page
 > The Page should be Mashup of at least Two Web Services (refer to the web services from the spreadsheet). One of them should be from the list of knowledge/Machine learning/AI services and that you haven't used in your previous work.
+
 ![12](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB2/Documentation/Screenshots/12mainAC.png)
+
 * This page includes the Price Api from walmart lab and Google Cloud Vision. And we already talked about the Google Vision which is not used in our project before.
+
 ![13](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB2/Documentation/Screenshots/13priceApi.png)
+
 * The another price api we using for product, it will gives the product price info when you type some word of the product name.
 ```javascript
 searchapiItems(apiItemsName) {
@@ -232,7 +236,57 @@ searchapiItems(apiItemsName) {
 ### 2. Testing
 > Write at least 3-unit test cases related to your application
 
+```javascript
+import { async, TestBed } from "@angular/core/testing";
+import { IonicModule, Platform } from "ionic-angular";
+import { StatusBar } from "@ionic-native/status-bar";
+import { SplashScreen } from "@ionic-native/splash-screen";
+import { StatusBarMock, SplashScreenMock, PlatformMock } from "ionic-mocks-jest";
+import { MyApp } from "./app.component";
+import { Settings } from "../providers";
+export class SettingsServiceStub{
+	public get(key: any): any {
+		Observable.of(key);
+	}
+}
+describe("MyApp Component", () => {
+  let fixture;
+  let component;
+
+  beforeEach(
+    async(() => {
+      TestBed.configureTestingModule({
+        declarations: [MyApp],
+        imports: [IonicModule.forRoot(MyApp),
+        ],
+        providers: [
+          { provide: StatusBar,  useFactory: () => StatusBarMock.instance() },
+          { provide: SplashScreen,  useFactory: () => SplashScreenMock.instance() },
+          { provide: Platform, useFactory: () => PlatformMock.instance() },
+          { provide: Settings, useClass: SettingsServiceStub }
+        ]
+      });
+    })
+  );
+  beforeEach(() => {
+    fixture = TestBed.createComponent(MyApp);
+    component = fixture.componentInstance;
+  });
+  it("should be created", () => {
+    expect(component instanceof MyApp).toBe(true);
+  });
+  it("should have 14 pages", () => {
+    expect(component.pages.length).toBe(14);
+  });
+  it("root should be tutorial", () => {
+    //console.log(component);
+    expect(component.rootPage).toBe('TutorialPage');
+  });
+});
+```
+* These are the test code for our application
 ![15](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB2/Documentation/Screenshots/15testExecution.png)
+* tests run and pass
 #### 
 For testing we integrated jest into our ionic package along with the jest-preset-angular npm package, which helped the tests work without challenging manual configuration. After installing jest we created npm scripts to trigger the test suite and configured our tsconfig files to point towards the code we wanted tested and exclude non-testable directories. We then wrote three tests specific to our code: 
 * 1) that the app stood up and created an instance of the MyApp component
