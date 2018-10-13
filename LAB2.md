@@ -231,6 +231,7 @@ searchapiItems(apiItemsName) {
 ---
 ### 2. Testing
 > Write at least 3-unit test cases related to your application
+
 ![15](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB2/Documentation/Screenshots/15testExecution.png)
 #### 
 For testing we integrated jest into our ionic package along with the jest-preset-angular npm package, which helped the tests work without challenging manual configuration. After installing jest we created npm scripts to trigger the test suite and configured our tsconfig files to point towards the code we wanted tested and exclude non-testable directories. We then wrote three tests specific to our code: 
@@ -245,6 +246,7 @@ For testing we integrated jest into our ionic package along with the jest-preset
 * The plugins we are using
 ### 4. Performance
 > YSlow is not under maintenance
+
 ![16](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB2/Documentation/Screenshots/16yslowAlternative.png)
 While yslow has not been maintained for many years, we still felt it would be possible and beneficial to analyze our app's load times. To accomplish this we installed the "page load time" extension for Chrome. It provides timed analysis of the loading each  of each page component. On running the app, we found that routing to the app (including dns and request time) took 0 ms, which makes sense since the app is loaded on the machine running the test. Loading the domain object model took 1015 ms, which was the vast majority of our load time. With the complexity and wonderfully immersive UI the app has right now, a load time of 1015 for the DOM is well within bounds
 ---
