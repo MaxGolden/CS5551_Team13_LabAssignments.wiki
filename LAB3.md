@@ -6,9 +6,9 @@ John C Goza / ClassID:14 / TeamID: 13-1
 ---
 ## Lab3 - Create a client-server application having
 
-* Code Link: [Lab3_Code](https://) <br>
+* Code Link: [Lab3_Code](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/tree/master/LAB3/Source/lab3) <br>
 
-* YouTube Link: [LAB3_Video](https://)
+* YouTube Link: [LAB3_Video](https://youtu.be/coPLr1GR6iY)
 
 * Heroku Link: [LAB3_Heroku](https://cs5551lab3.herokuapp.com/)
 
