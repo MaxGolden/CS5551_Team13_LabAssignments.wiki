@@ -16,7 +16,7 @@ John C Goza / ClassID:14 / TeamID: 13-1
 
 ### MongoDB collections related to my project.
 
-* We were using Firebase for our project, however, in order to try the MongoDB and for lab3 requirement, we add our product info storage samples from our project into MongoDB and demonstrate CRUD
+* We were using Firebase for our project, however, in order to try the MongoDB and for the lab3 requirement, we add our product info storage samples from our project into MongoDB and demonstrate CRUD
 
 ![1](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB3/Documentation/Screenshots/1mongoDB.png)
 * These are the sample already been insert to the MongoDB database
@@ -26,7 +26,7 @@ John C Goza / ClassID:14 / TeamID: 13-1
 * Here, we already deployed our REST service in Heroku, and show CRUD operations
 
 ![1](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB3/Documentation/Screenshots/1home.png)
-* This is the HOME page and when you click the `Add Discover` , it will show text areas for you to add product info.
+* This is the HOME page and when you click the `Add Discover`, it will show text areas for you to add product info.
 
 ```html
 <h1 onclick="showAdd()">Add Discover</h1>
@@ -57,7 +57,7 @@ John C Goza / ClassID:14 / TeamID: 13-1
 ### `C` Operation
 
 ![2](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB3/Documentation/Screenshots/2add.png)
-* We can add our discover for a product after click the button 
+* We can add our discover for a product after clicking the button 
 
 ![3](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB3/Documentation/Screenshots/3succ.png)
 * Add success alert shows on top of the website
@@ -82,11 +82,11 @@ app.post('/insert', function (req, res) {
 ### `R` Operation
 
 ![4](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB3/Documentation/Screenshots/4search.png)
-* Read the data by click `Search` button after type the name of product
+* Read the data by click `Search` button after type the name of the product
 
 
 ![5](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB3/Documentation/Screenshots/5showresult.png)
-* Click the `Show result` button, then the product infomation will show there for you
+* Click the `Show result` button, then the product information will show there for you
 
 ```javascript
 app.post('/search', function (req, res, next) {
@@ -120,12 +120,12 @@ app.post('/search', function (req, res, next) {
 ### `D`  Operation
 
 ![6](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB3/Documentation/Screenshots/6delete.png)
-* Click the `Delete` button, then the product infomation will be deleted
+* Click the `Delete` button, then the product information will be deleted
 
 ![7](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB3/Documentation/Screenshots/7nofound.png)
-* And when you search the product again, website will tell you that the product not found in database.
+* And when you search the product again, the website will tell you that the product not found in the database.
 
-```javasctipt
+```javascript
 app.post('/delete', function (req, res, next) {
     var id = req.body.id;
 
@@ -153,9 +153,9 @@ app.post('/delete', function (req, res, next) {
 * Success
 
 ![10](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB3/Documentation/Screenshots/10succ1.png)
-* And the price of this product have been updated.
+* And the price of this product has been updated.
 
-```javasctipt
+```javascript
 app.post('/updata', function (req, res, next) {
     var item = {
         name: req.body.name,
@@ -179,7 +179,7 @@ app.post('/updata', function (req, res, next) {
 ## Node Module
 > In the project, we use a lot of node modules, like googleplus, angularfirebase based on IONIC 3. However, we just create some of our modules in this lab3.
 
-```json
+```javascript
   "dependencies": {
     "assert": "^1.4.1",
     "body-parser": "^1.17.2",
@@ -194,7 +194,7 @@ app.post('/updata', function (req, res, next) {
 
 ![12](https://github.com/MaxGolden/CS5551_Team13_LabAssignments/blob/master/LAB3/Documentation/Screenshots/12.png)
 * This is the Terminal, and we use `Chalk` as a useful node module for us to test our lab. <br>
-It is incredibly easy to use and it make life easier on us to discover the bugs and problems <br>
+It is incredibly easy to use and it makes life easier on us to discover the bugs and problems <br>
 We are no longer need to search through text all colored the same for a specific console.log. 
 
 ### Google Map
